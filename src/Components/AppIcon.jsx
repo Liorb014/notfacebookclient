@@ -1,10 +1,11 @@
 import React from 'react';
 import {CardMedia} from "@mui/material";
+import appIcon from "../Assets/NoFacebookIcon.webp";
 
 function AppIcon(props) {
     return (
         <CardMedia
-            image={require("../Assets/NoFacebookIcon.webp")}
+            image={appIcon}
             sx={{ height: props.size , width: props.size }}
         />
     );
